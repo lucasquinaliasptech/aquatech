@@ -82,7 +82,7 @@ span {
 }
 
 .box h4 {
-    color: #c83e67;
+    color: #dc345e;
 }
 
 .box p {
@@ -97,4 +97,54 @@ span {
     height: 100px;
     color: white;
     text-align: center;
+}
+
+.login {
+    height: 700px;
+    background-image: url('../assets/imgs/bg-jelly-fish-para_outras_pags.png');
+    display: flex;
+    align-items: center;
+}
+
+.login .container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.card {
+    background-color: #e5e5e5;
+    text-align: center;
+    padding: 40px;
+    border-radius: 10px;
+    color: #d77193;
+    width: 50%;
+}
+
+.card h2 {
+    font-size: 42px;
+}
+
+.campo {
+    text-align: start;
+    padding: 10px 0;
+}
+
+.campo input {
+    text-align: center;
+    border: 2px solid #5eb6ca;
+    border-radius: 10px;
+    height: 40px;
+    width: 100%;
+}
+
+.botao {
+    background-color: #dc345e;
+    padding: 10px 50px;
+    margin-top: 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
 }
